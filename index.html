@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Time tracking dashboard</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="name-head">
+        <div class="user">
+          <div class="top" id="info">
+            <img src="./images/image-jeremy.png"alt="Jeremy"/>
+            <div class="item">
+              <p> Report for</p> 
+            <p id="name">Jeremy Robson</p> 
+            </div> 
+          </div>
+          
+          <div class="bottom" id="info-bottom">
+            <button id="daily"> Daily</button>
+            <button id="weekly"> Weekly</button>
+            <button id="monthly"> Monthly</button>
+          </div>
+
+        </div>
+    </div>
+    <div class="the-rest">
+        <div class="work">
+          <div class="top">
+            <img src="./images/icon-work.svg" alt="work" class="symbol">
+
+          </div>
+          <div class="bottom">
+          <div class="left">
+            <p>Work</p>
+             <img src="./images/icon-ellipsis.svg">
+          </div> 
+            
+            <div class="right">
+             <p class="current work-current"></p>
+              <p class="previous work-previous"></p>
+            </div>
+          </div>
+        </div>
+        <div class="play">
+          <div class="top">
+            <img src="./images/icon-play.svg" alt="play" class="symbol">
+
+          </div>
+          <div class="bottom">
+          <div class="left">
+            <p>Play</p>
+            <img src="./images/icon-ellipsis.svg"> 
+          </div> 
+            <div class="right">
+              <p class="current play-current"></p>
+              <p class="previous play-previous"></p>
+            </div>
+          </div>
+        </div>
+        <div class="study">
+          <div class="top">
+            <img src="./images/icon-study.svg" alt="study" class="symbol">
+          </div>
+          <div class="bottom">
+            <div class="left">
+              <p>Study</p>
+              <img src="./images/icon-ellipsis.svg">
+            </div> 
+            <div class="right">
+              <p class="current study-current"></p>
+              <p class="previous study-previous"></p>
+            </div> 
+            </div>
+        </div>
+        <div class="exercise">
+          <div class="top">
+            <img src="./images/icon-exercise.svg" alt="exercise" class="symbol">
+
+          </div>
+          <div class="bottom">
+            <div class="left">
+              <p>Exercise</p>
+              <img src="./images/icon-ellipsis.svg">
+
+            </div>
+            <div class="right">
+              <p class="current exercise-current"></p>
+              <p class="previous exercise-previous"></p>
+            </div>
+            
+          </div>
+        </div>
+        <div class="social">
+          <div class="top">
+            <img src="./images/icon-social.svg" alt="social" class="symbol">
+          </div>
+          <div class="bottom">
+          <div class="left">
+              <p>Social</p>
+               <img src="./images/icon-ellipsis.svg">
+             </div>
+          <div class="right">
+             <p class="current social-current"></p>
+              <p class="previous social-previous"></p>
+          </div>
+          </div>
+        </div>
+        <div class="selfcare">
+          <div class="top">
+            <img src="./images/icon-self-care.svg" alt="selfcare" class="symbol">
+
+          </div>
+          <div class="bottom">
+            <div class="left">
+              <p>Self-care</p>
+              <img src="./images/icon-ellipsis.svg">
+            </div>
+          <div class="right">
+                <p class="current selfcare-current"></p>
+              <p class="previous selfcare-previous"></p>
+            </div>
+          </div>
+        </div>
+     </div>
+  </div>
+  <script src="script.js"></script>
+     
+
+      
+
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
